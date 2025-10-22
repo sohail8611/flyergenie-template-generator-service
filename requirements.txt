@@ -1,0 +1,62 @@
+###########################################
+# Real Estate Flyer Generator
+# -----------------------------------------
+# This FastAPI application dynamically renders
+# real estate flyer templates (HTML + TailwindCSS)
+# into PNG images using Playwright, then uploads
+# them to Cloudinary for hosting.
+#
+# Built with:
+#   - FastAPI (Backend API)
+#   - Jinja2 (HTML Templates)
+#   - Playwright (HTML → Image)
+#   - Cloudinary (Image Uploading)
+#
+# -----------------------------------------
+# HOW TO RUN THIS PROJECT
+# -----------------------------------------
+# Install dependencies:
+#     pip install -r requirements.txt
+#
+# Install Playwright Chromium browser:
+#     playwright install chromium
+#
+# Configure Cloudinary credentials:
+#     Set your credentials in `config.py` 
+#
+# Run the FastAPI app:
+#     uvicorn main:app
+#
+# The app will start at:
+#     http://127.0.0.1:8000
+#
+# Test the API at:
+#     http://127.0.0.1:8000/docs
+#
+###########################################
+
+
+# --- Web Framework ---
+fastapi==0.116.1             # High-performance async web API framework
+uvicorn==0.35.0              # ASGI server to run FastAPI app
+starlette==0.47.2            # Core ASGI toolkit used by FastAPI
+
+# --- Template Rendering ---
+jinja2==3.1.6                # Jinja2 for HTML templating
+markupsafe==3.0.2            # For safe HTML escaping
+
+# --- Data Validation ---
+pydantic==2.11.7             # For defining request/response models
+pydantic_core==2.33.2        # Core engine for Pydantic v2
+
+# --- Cloudinary Integration ---
+cloudinary==1.44.1           # Cloud image hosting + upload API
+
+# --- HTML → Image Rendering ---
+playwright==1.55.0           # Headless Chromium for screenshot generation
+pyee==13.0.0                 # Event emitter used internally by Playwright
+
+# --- Supporting Dependencies ---
+anyio==4.9.0                 # Async I/O library used by FastAPI
+sniffio==1.3.1               # Async detection helper
+typing-extensions==4.14.1    # Typing features for Pydantic/FastAPI
